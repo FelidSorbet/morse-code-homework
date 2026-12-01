@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morse Audio</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #111;
+      color: #eee;
+    }
+    audio { width: min(90vw, 480px); }
+  </style>
+</head>
+<body>
+  <h1>Morse Audio</h1>
+  <audio id="player" controls preload="auto">
+    <source src="morse.wav" type="audio/wav">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
